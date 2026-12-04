@@ -11,6 +11,9 @@ blockchain/keys/
 # 运行时上传的单证文件
 backend/uploads/
 
+# 运行时生成的链下业务数据（商品档案、单证元数据）
+backend/data/
+
 # 日志
 *.log
 npm-debug.log*
